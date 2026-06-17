@@ -1,0 +1,6 @@
+# Cobalt Strike Activation Emulator — dependencies
+# Скрипт использует только стандартную библиотеку Python 3.9+.
+# Внешние зависимости не требуются.
+
+# Для запуска TeamServer необходима Java (JDK 8 или 11):
+#   sudo apt install openjdk-11-jdk
