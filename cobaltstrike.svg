@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="#1a1a2e" stroke="#e94560" stroke-width="4"/>
+  <!-- Crosshair lines -->
+  <line x1="64" y1="8" x2="64" y2="40" stroke="#e94560" stroke-width="3"/>
+  <line x1="64" y1="88" x2="64" y2="120" stroke="#e94560" stroke-width="3"/>
+  <line x1="8" y1="64" x2="40" y2="64" stroke="#e94560" stroke-width="3"/>
+  <line x1="88" y1="64" x2="120" y2="64" stroke="#e94560" stroke-width="3"/>
+  <!-- Inner circle -->
+  <circle cx="64" cy="64" r="32" fill="none" stroke="#e94560" stroke-width="2.5" stroke-dasharray="8 4"/>
+  <!-- Diamond target -->
+  <polygon points="64,24 96,64 64,104 32,64" fill="#e94560" fill-opacity="0.85"/>
+  <!-- Inner diamond -->
+  <polygon points="64,40 80,64 64,88 48,64" fill="#1a1a2e"/>
+  <!-- Center dot -->
+  <circle cx="64" cy="64" r="5" fill="#e94560"/>
+</svg>

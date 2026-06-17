@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Cobalt Strike
+Name[ru]=Cobalt Strike
+Comment=Red Team C2 Framework — TeamServer
+Comment[ru]=Red Team C2 Framework — сервер управления
+Exec=/home/ubuntu/Projects/cobalt-strike-lab/launch-cs.sh
+Terminal=true
+Type=Application
+Icon=/home/ubuntu/Projects/cobalt-strike-lab/cobaltstrike.png
+Categories=Security;Network;
+StartupNotify=true
